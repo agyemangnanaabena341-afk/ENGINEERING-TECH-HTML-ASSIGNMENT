@@ -325,3 +325,17 @@ html.dark-mode .contact-form-section {
     color: white;
     cursor: pointer;
 }
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    background-color: #333;
+    color: white;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px 0;
+}
