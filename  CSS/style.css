@@ -43,3 +43,41 @@ nav {
 .nav-links a:hover {
     color: #b76e79;
 }
+
+
+/* Homepage */
+
+.hero-text {
+    max-width: 800px;
+    margin: 100px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.intro {
+    color: #b76e79;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 span {
+    color: #b76e79;
+}
+
+.hero-text h2 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
