@@ -1,6 +1,32 @@
-window.addEventListener("load", function() {
-    alert("This website was made for you, yes you, to know a little bit about me😁.");
-});
+const themeToggle = document.getElementById("themeToggle");
+
+// Check the saved theme
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    document.documentElement.classList.add("dark-mode");
+}
+
+// Update the button
+if (themeToggle) {
+    themeToggle.textContent =
+        document.documentElement.classList.contains("dark-mode")
+        ? "Switch to Light Mode"
+        : "Switch to Dark Mode";
+
+    themeToggle.addEventListener("click", function() {
+        document.documentElement.classList.toggle("dark-mode");
+
+        const isDark = document.documentElement.classList.contains("dark-mode");
+
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+
+        themeToggle.textContent = isDark
+            ? "Switch to Light Mode"
+            : "Switch to Dark Mode";
+    });
+}
+
 
 const contactForm = document.getElementById("contactForm");
 
@@ -28,30 +54,3 @@ if (contactForm) {
     });
 }
 
-const themeToggle = document.getElementById("themeToggle");
-
-// Check whether the visitor previously selected dark mode
-const savedTheme = localStorage.getItem("theme");
-
-if (savedTheme === "dark") {
-    document.body.classList.add("dark-mode");
-}
-
-// Update the button text
-if (themeToggle) {
-    if (document.body.classList.contains("dark-mode")) {
-        themeToggle.textContent = "Switch to Light Mode";
-    }
-
-    themeToggle.addEventListener("click", function() {
-        document.body.classList.toggle("dark-mode");
-
-        if (document.body.classList.contains("dark-mode")) {
-            localStorage.setItem("theme", "dark");
-            themeToggle.textContent = "Switch to Light Mode";
-        } else {
-            localStorage.setItem("theme", "light");
-            themeToggle.textContent = "Switch to Dark Mode";
-        }
-    });
-}
