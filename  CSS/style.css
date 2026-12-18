@@ -277,27 +277,43 @@ nav {
     }
 }
 
-.dark-mode {
+
+/* Dark Mode */
+
+html.dark-mode {
+    background-color: #222;
+}
+
+html.dark-mode body {
     background-color: #222;
     color: white;
+    min-height: 100vh;
 }
 
-.dark-mode header {
+html.dark-mode header {
     background-color: #333;
 }
 
-.dark-mode .interest-card,
-.dark-mode .contact-form-section {
+html.dark-mode .nav-links a {
+    color: white;
+}
+
+html.dark-mode .hero-text h1,
+html.dark-mode .hero-text h2,
+html.dark-mode .hero-text p {
+    color: white;
+}
+
+html.dark-mode .story-page h1,
+html.dark-mode .contact-intro p,
+html.dark-mode .contact-form-section h2,
+html.dark-mode .form-group label {
+    color: white;
+}
+
+html.dark-mode .interest-card,
+html.dark-mode .contact-form-section {
     background-color: #333;
-    color: white;
-}
-
-.dark-mode .nav-links a {
-    color: white;
-}
-
-.dark-mode .hero-text h1,
-.dark-mode .hero-text h2 {
     color: white;
 }
 
