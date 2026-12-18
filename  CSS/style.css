@@ -210,3 +210,69 @@ nav {
     cursor: pointer;
     font-size: 15px;
 }
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero-text {
+        margin: 60px auto;
+        padding: 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text h2 {
+        font-size: 18px;
+    }
+
+    .story-page,
+    .contact-page {
+        margin: 35px auto;
+        padding: 15px;
+    }
+
+    .interest-card {
+        padding: 20px;
+    }
+
+    .contact-form-section {
+        padding: 20px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .nav-links {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero-text h1 {
+        font-size: 27px;
+    }
+
+    .hero-text h2 {
+        font-size: 16px;
+    }
+
+    .contact-intro h1 {
+        font-size: 29px;
+    }
+}
